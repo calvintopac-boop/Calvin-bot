@@ -1,4 +1,4 @@
-// const http = require('http');
+const http = require('http');
 http.createServer((req,res)=>res.end('Calvin Bot is Alive')).listen(process.env.PORT || 3000);CALVIN BOT - By Calvin Killer Topac
 const { default: makeWASocket, useMultiFileAuthState, DisconnectReason, fetchLatestBaileysVersion } = require('@whiskeysockets/baileys');
 const pino = require('pino');
